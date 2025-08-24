@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "name": "Einführung - Erste Schritte",
+    "description": "Lerne die Grundlagen der Roboter-Steuerung: Bewegung und Richtungsänderung.",
+    "difficulty": "Anfänger",
+    "author": "Robot Framework Niki",
+    "version": "1.0",
+    "estimated_time": "2-3 Minuten",
+    "learning_objectives": [
+      "Roboter vorwärts bewegen",
+      "Roboter nach links drehen",
+      "Einfache Navigation zum Ziel"
+    ]
+  },
+  "level": {
+    "width": 8,
+    "height": 6,
+    "robot_start": {
+      "x": 1,
+      "y": 4,
+      "direction": "EAST"
+    },
+    "goal": {
+      "x": 6,
+      "y": 1
+    },
+    "walls": [
+      {"x": 3, "y": 3},
+      {"x": 4, "y": 3},
+      {"x": 5, "y": 3},
+      {"x": 3, "y": 2},
+      {"x": 3, "y": 1}
+    ],
+    "items": [],
+    "obstacles": [],
+    "description": "Führe den Roboter vom Startpunkt zum grünen Ziel. Verwende 'Gehe Vor' und 'Drehe Links' um Hindernisse zu umgehen."
+  }
+}

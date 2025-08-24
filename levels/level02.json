@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "name": "Sammle Kristalle",
+    "description": "Sammle alle blauen Kristalle und bringe sie zum Ziel.",
+    "difficulty": "Leicht",
+    "author": "Robot Framework Niki",
+    "version": "1.0",
+    "estimated_time": "5 Minuten",
+    "learning_objectives": [
+      "Gegenstände aufheben mit 'Hebe Gegenstand Auf'",
+      "Komplexere Pfadfindung",
+      "Mehrere Aufgaben kombinieren"
+    ]
+  },
+  "level": {
+    "width": 10,
+    "height": 8,
+    "robot_start": {
+      "x": 1,
+      "y": 6,
+      "direction": "NORTH"
+    },
+    "goal": {
+      "x": 8,
+      "y": 1
+    },
+    "walls": [
+      {"x": 2, "y": 5},
+      {"x": 3, "y": 5},
+      {"x": 4, "y": 5},
+      {"x": 5, "y": 5},
+      {"x": 6, "y": 5},
+      {"x": 6, "y": 4},
+      {"x": 6, "y": 3},
+      {"x": 6, "y": 2}
+    ],
+    "items": [
+      {"x": 1, "y": 3, "type": "crystal"},
+      {"x": 4, "y": 2, "type": "crystal"},
+      {"x": 7, "y": 6, "type": "crystal"}
+    ],
+    "obstacles": [],
+    "description": "Sammle alle 3 blauen Kristalle und bringe sie zum grünen Ziel. Alle Kristalle müssen eingesammelt werden!"
+  }
+}

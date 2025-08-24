@@ -1,0 +1,9 @@
+.venv/
+results/
+__pycache__/
+
+*.pyc
+
+log.html
+output.xml
+report.html
