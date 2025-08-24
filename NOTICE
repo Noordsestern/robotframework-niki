@@ -1,0 +1,38 @@
+Robot Framework Niki
+Copyright (c) 2024 noordsestern
+
+Licensed under the EUPL, Version 1.2 or – as soon they will be approved by the 
+European Commission - subsequent versions of the EUPL (the "Licence");
+You may not use this work except in compliance with the Licence.
+
+You may obtain a copy of the Licence at:
+https://joinup.ec.europa.eu/software/page/eupl
+
+Unless required by applicable law or agreed to in writing, software distributed 
+under the Licence is distributed on an "AS IS" basis, WITHOUT WARRANTIES OR 
+CONDITIONS OF ANY KIND, either express or implied. See the Licence for the 
+specific language governing permissions and limitations under the Licence.
+
+================================================================================
+
+This project includes the following third-party software:
+
+Robot Framework
+Copyright (c) 2008-2024 Robot Framework Foundation
+Licensed under the Apache License, Version 2.0
+https://robotframework.org/
+
+Pygame
+Copyright (c) 2000-2024 pygame contributors
+Licensed under the GNU Lesser General Public License (LGPL)
+https://www.pygame.org/
+
+Python
+Copyright (c) 2001-2024 Python Software Foundation
+Licensed under the Python Software Foundation License
+https://www.python.org/
+
+================================================================================
+
+This educational programming game is inspired by the concept of "Niki der Roboter" 
+for teaching programming fundamentals.

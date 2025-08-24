@@ -1,5 +1,13 @@
 """
 Setup-Skript für Robot Framework Niki
+
+Copyright (c) 2024 noordsestern
+
+Licensed under the EUPL, Version 1.2 or – as soon they will be approved by the 
+European Commission - subsequent versions of the EUPL (the "Licence");
+You may not use this work except in compliance with the Licence.
+You may obtain a copy of the Licence at:
+https://joinup.ec.europa.eu/software/page/eupl
 """
 
 from setuptools import setup, find_packages
@@ -12,16 +20,16 @@ long_description = readme_path.read_text(encoding="utf-8") if readme_path.exists
 setup(
     name="robot-framework-niki",
     version="1.0.0",
-    author="Robot Framework Niki Team", 
-    author_email="info@imbus.de",
+    author="noordsestern", 
+    author_email="",
     description="Lernspiel für Robot Framework mit Niki dem Roboter",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/imbus/robot-framework-niki",
+    url="https://github.com/noordsestern/robotframework-niki",
     project_urls={
-        "Bug Reports": "https://github.com/imbus/robot-framework-niki/issues",
-        "Source": "https://github.com/imbus/robot-framework-niki",
-        "Documentation": "https://github.com/imbus/robot-framework-niki/wiki",
+        "Bug Reports": "https://github.com/noordsestern/robotframework-niki/issues",
+        "Source": "https://github.com/noordsestern/robotframework-niki",
+        "Documentation": "https://github.com/noordsestern/robotframework-niki/wiki",
     },
     packages=find_packages(),
     classifiers=[
@@ -31,7 +39,7 @@ setup(
         "Topic :: Education",
         "Topic :: Software Development :: Testing",
         "Topic :: Games/Entertainment :: Puzzle Games",
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: European Union Public Licence 1.2 (EUPL 1.2)",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9", 

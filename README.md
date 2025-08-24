@@ -165,18 +165,36 @@ Beiträge sind willkommen! Siehe [CONTRIBUTING.md](CONTRIBUTING.md) für Details
 
 ## 📝 Lizenz
 
-Dieses Projekt steht unter der MIT-Lizenz. Siehe [LICENSE](LICENSE) für Details.
+Dieses Projekt steht unter der **EUPL v1.2** (European Union Public Licence). 
 
-## 🏢 Über imbus
+### 🇪🇺 Warum EUPL?
+- **Vollständig Open Source** - Freie Nutzung für Bildung und Entwicklung
+- **Copyleft-Schutz** - Verbesserungen bleiben der Community erhalten  
+- **EU-Rechtskonform** - Speziell für europäische Projekte entwickelt
+- **Kompatibel** - Arbeitet mit Apache 2.0, LGPL und anderen Lizenzen zusammen
 
-Robot Framework Niki wird von [imbus AG](https://www.imbus.de) entwickelt, einem führenden Anbieter von Software-Qualitätssicherung und Testautomatisierung.
+### 📄 Lizenz-Details
+- **Hauptlizenz**: [EUPL v1.2](LICENSE)
+- **Copyright**: (c) 2024 noordsestern
+- **Lizenz-URL**: https://joinup.ec.europa.eu/software/page/eupl
+
+### 🔗 Abhängigkeiten
+- **Robot Framework**: Apache 2.0 License ✅
+- **Pygame**: LGPL License ✅  
+- **Python**: PSF License ✅
+
+Alle Abhängigkeiten sind vollständig kompatibel mit EUPL v1.2.
+
+## 🏢 Über das Projekt
+
+Robot Framework Niki ist ein Open Source Bildungsprojekt, das die Grundlagen der Programmierung mit Robot Framework auf spielerische Weise vermittelt.
 
 ## 🎮 Credits
 
 - Inspiriert von "Niki der Roboter" 
 - Entwickelt mit ❤️ für die Robot Framework Community
 - Pixel Art Design im Retro-Stil
-- imbus Corporate Design Integration
+- Educational Gaming für Programmierlernende
 
 ---
 

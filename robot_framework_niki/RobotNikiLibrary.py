@@ -1,5 +1,13 @@
 """
 Robot Framework Library für das Niki-Spiel
+
+Copyright (c) 2024 noordsestern
+
+Licensed under the EUPL, Version 1.2 or – as soon they will be approved by the 
+European Commission - subsequent versions of the EUPL (the "Licence");
+You may not use this work except in compliance with the Licence.
+You may obtain a copy of the Licence at:
+https://joinup.ec.europa.eu/software/page/eupl
 """
 
 from pathlib import Path
